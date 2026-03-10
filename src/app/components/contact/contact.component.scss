@@ -1,0 +1,132 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-bottom: 4rem;
+  align-items: start;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
+
+.contact-lead {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.email-btn {
+  font-size: 0.9rem;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem;
+
+  &:hover {
+    border-color: var(--accent-blue);
+  }
+
+  .contact-card-icon {
+    color: var(--accent-blue);
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+  }
+
+  .contact-card-label {
+    font-size: 0.72rem;
+    font-family: 'IBM Plex Mono', monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    margin-bottom: 0.2rem;
+  }
+
+  .contact-card-value {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    transition: color 0.2s;
+
+    &:hover { color: var(--accent-red); }
+  }
+}
+
+/* Referees */
+.referees-section {
+  border-top: 1px solid var(--border-color);
+  padding-top: 3rem;
+}
+
+.referees-title {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-family: 'IBM Plex Mono', monospace;
+  margin-bottom: 1.5rem;
+}
+
+.referees-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.referee-card {
+  &:hover { border-color: var(--accent-blue); }
+
+  .referee-name {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+  }
+
+  .referee-title {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 0.15rem;
+  }
+
+  .referee-org {
+    font-size: 0.8rem;
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--accent-blue);
+    margin-bottom: 1rem;
+  }
+
+  .referee-contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .referee-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--text-muted);
+    transition: color 0.2s;
+
+    &:hover { color: var(--accent-red); }
+  }
+}
